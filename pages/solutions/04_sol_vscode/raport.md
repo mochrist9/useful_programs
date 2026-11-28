@@ -260,7 +260,7 @@ Składowa pozioma prędkości pozostaje stała. Składowa pionowa maleje liniowo
 
 $$\vert{}\vec v(t)\vert{}=\sqrt{v_x(t)^2+v_y(t)^2}.$$
 
-![Składowe prędkości i szybkość dla modelu idealnego oraz modelu z oporem](.04_predkosc_czas.png)
+![Składowe prędkości i szybkość dla modelu idealnego oraz modelu z oporem](./04_predkosc_czas.png)
 
 *Rysunek 4. W modelu z oporem wartość bezwzględna poziomej składowej prędkości maleje, ponieważ siła oporu przeciwdziała ruchowi w poziomie. Szybkość jest najmniejsza w pobliżu apogeum, ale w tym modelu nie musi być tam równa zeru — pozostaje pozioma składowa ruchu.*
 
